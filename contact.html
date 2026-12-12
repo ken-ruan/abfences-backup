@@ -154,6 +154,17 @@ margin-left: auto;
   
 	 <div class="form"><form id="contactForm" name="myForm" action="https://api.web3forms.com/submit" method="post">
  <input type="hidden" name="access_key" value="413627fc-53d9-4470-9b1f-eba002d3abda">
+		 <!-- 1. 在表单里加一个隐藏框，用来装 IP -->
+<input type="hidden" name="customer_ip" id="customer_ip" value="">
+
+<!-- 2. 加一段脚本，自动获取 IP 并填进上面的框里 -->
+<script>
+  fetch('https://api.ipify.org?format=json')
+    .then(response => response.json())
+    .then(data => {
+      document.getElementById('customer_ip').value = data.ip;
+    });
+</script>
 		 <!-- 防重复提交表单-->
    <input type="hidden" name="token" value="<?php echo $_SESSION['token']?>">
      <!-- 防重复提交表单-->
