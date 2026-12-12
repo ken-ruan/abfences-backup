@@ -156,15 +156,6 @@ margin-left: auto;
  <input type="hidden" name="access_key" value="413627fc-53d9-4470-9b1f-eba002d3abda">
 		 <!-- 1. 在表单里加一个隐藏框，用来装 IP -->
 <input type="hidden" name="customer_ip" id="customer_ip" value="">
-
-<!-- 2. 加一段脚本，自动获取 IP 并填进上面的框里 -->
-<script>
-  fetch('https://api.ipify.org?format=json')
-    .then(response => response.json())
-    .then(data => {
-      document.getElementById('customer_ip').value = data.ip;
-    });
-</script>
 		 <!-- 防重复提交表单-->
    <input type="hidden" name="token" value="<?php echo $_SESSION['token']?>">
      <!-- 防重复提交表单-->
@@ -198,6 +189,22 @@ margin-left: auto;
 		<button type="submit" class="btn-submit" id="submitBtn">Submit</button></div>
 </form></div>
 <script>
+	 // 页面一加载，就在后台偷偷查 IP，不耽误任何事
+  window.onload = function() {
+    fetch('https://api.ipify.org?format=json')
+      .then(response => response.json())
+      .then(data => {
+        // 查到了就填进去
+        const ipInput = document.getElementById('customer_ip');
+        if (ipInput) {
+          ipInput.value = data.ip;
+        }
+      })
+      .catch(error => {
+        // 就算查失败了，也不报错，直接忽略，保证邮件能发出去
+        console.log('IP获取失败，但不影响发邮件');
+      });
+  };
 // 生成随机验证码
 function generateCaptcha() {
   const chars = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
