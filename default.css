@@ -1,0 +1,773 @@
+/* CSS Document */
+
+*{
+	margin:0 auto;
+	font-family:Arial, Helvetica, sans-serif;
+    padding:0px;
+	border: 0px solid  #FF0000;
+	box-sizing: border-box;
+-webkit-box-sizing: border-box; 
+-moz-box-sizing: border-box;
+background-color: ;/* 此作用于整体，即使处于不同的层，位于页面上的其他div默认是无色透明的;另外，设置白色后，logo下面有底色？？？ */
+	
+}
+
+ @media (max-width:599px)
+{
+.clear{ clear:both; height:0.33em;}
+  body{/*font-size:0.725rem;*/}
+          #email {display: none;} 
+
+#pro00{width:100%;margin:0 auto;  /*background:#994466; height:30px;*/}
+#proo{;width:100%;margin:0 auto; /*background:#998866;height:30px*/}
+   
+#proo ul{ width:85%;height:100%;list-style-type:none;padding:0;margin: 0 auto; /*border:1px solid #000;*/} 
+#proo ul li{float:left; width:25%;height:100%;} 
+#proo ul li a{display:block;cursor:pointer;width:100%; height:100%;text-align:center;text-decoration:none;line-height:2em;color:#3366ff;font-weight:bold;background-color:} 
+#proo li .hover{ color:#e97c13;border-bottom: solid 4px #e97c13;  /* background-color:#00CC99;*/}
+#proo ul li a:hover,a:active
+{font-stretch:extra-expanded; font-weight:bold; 
+/*background-color:#cc7700;font-size:x-large;*/
+}
+.lib_Contentbox{margin:0 auto;height:100%; width:100%; text-align:center; /*border:1px solid #0000FF;*/}
+   
+
+#showall{height:;width:97.5%;float: right;/*margin:0 auto; background:#00CC33*//*display: none*/}
+#show{height:;width:100%;margin:0 auto; overflow:hidden;display:block; /*background:#6cc0ea;*/ /*border:1px solid #000000;*/}
+.imgtext{height:; width:50%;text-align:center;float:left; padding-left:%; padding-right:2.5%; margin-bottom:1.5%/*background:#993366;*/ /*border:1px solid #00CC33; */}
+.img{width:95%; height:;text-align:center; margin:0 auto; margin-bottom:4px;/*border:1px solid #339933;*/} 
+.img img{ width:100%; height:100%; border:1px solid #ffffff;transition: all 0.6s;} 
+.img a:hover img{/*border:1px solid #00CCCC;*/ transform: scale(1.1);}
+.desc 
+  { width:94%; /*background: #00CC99;*/
+   /* border:1px solid #333333;*/
+   text-align:center;   height:2.5em; line-height:2.5em;font-size:0.9em;*/}
+   
+#txtpart{width:100%; margin: 0 auto;text-align:center;/* background: #FFFF33;*/}
+#txtcontainer{width:94%; margin: 0 auto; overflow:hidden; /* background: #33FF00;*/}
+.project,.news,.study{width:100%; margin-bottom:0.8em; /*float:left; padding-right:3.33%;background: #CCFFFF;*/ } 
+
+.nwm{ margin: 0 auto; /*height:1em; vertical-align:text-bottom;background: #CCFFFF;*/ } 
+.nw span{font-family: Arial, Helvetica, sans-serif; font-weight:bold; float:left;color: #3366ff;}
+
+.nw{width:80%;float:left; text-align:left;color: #3366ff;font-weight:bold;}
+.more{width:20%;font-family: Arial, Helvetica, sans-serif; float:right; }
+.more a{ text-decoration:none; color: #333333;font-size:1em;}
+.more a:active{background-color:#ffffff; font-size:larger;}
+
+.xuxian{width:100%;clear:both; border-top: #00CC99  dotted;}
+
+.ncon li{text-align:left; font-family: "Times New Roman", Times, serif;width:100%;margin: 0 auto;color: #333333; /*background: #00FFFF;*//* border:1px solid #000;*/}
+.ncon{padding-left:3.33%;}
+.ncon ul li a{text-decoration:none;; font-size:1em;color: #333333; line-height:1.5em;}
+.ncon ul li a:hover, a:visited{ text-decoration:underline;/*font-size: larger;*/}
+.ncon ul li a:active{background-color:#ffffff;}
+ 
+	.input-control {width:100%;
+	border:1px solid #CCCCCC;line-height:2em;  
+}
+.label-control {width:100%;line-height:2em;  font-size:0.9em;
+}
+.btn-submit{color:white; font-weight: bold; font-size:1.2em;line-height:2.4em; padding-left:0.2em; padding-right:0.2em;background:#3366FF;
+}
+.btn-submit:hover{
+  background-color:#3e8e41; /* 鼠标悬停时的背景颜色 */
+}
+} 
+
+
+@media (max-width:768px)
+{ body{font-size:1rem;}
+.clear{ clear:both; height:0.33em;}
+  #row3 {display: none;}
+
+ #email{display: ;}
+ 
+ #top0 {
+height:5.5em; background-color: #;}
+
+#top {
+height:5.5em;position:fixed;top:0em; left:0;z-index: 2;
+ background-color:#ffffFF;}
+ 
+.clear{ clear:both; height:0.33em;}
+
+
+  #row2 {
+	 padding-left:3%;
+}
+ 
+ .bg {position:fixed;top:0.875em; left:0;z-index: 2;
+background-color:; }
+
+.mobile-nav{  background-color:;width:100%;position:fixed; top:4.625em; left:0;z-index: 4;}
+
+#menuu{ list-style-type:none; background-color: #3366FF; font-weight:bold; width:100%; line-height:2.0em; float: right  ; text-align: ;}/*mobile-nav和menuu同时设置宽度才有用？*/
+
+#menuu a:link,a:visited
+{
+display:block; color:#ffffFF;  border:solid 1px #FFFFFF;
+text-decoration:none; 
+}
+
+#menuu a:hover,a:active
+{
+font-size: larger; color:#e97c13;
+}
+
+#row2 {
+	 padding-left:2%;
+}
+ 
+#email{
+padding-right:1.5%;}
+
+
+#pc p{width:100%;margin: 0 auto;text-align:center; color:#ffffff; line-height:2.0em; font-stretch:ultra-expanded; font-size:2em; font-weight:bold;
+ background-color:#3366ff;*/} 
+
+#proo ul li a{ font-size:0.9em;} 
+
+#bottom{ width:96%; background:#3366FF; padding:0px; border:0px solid #990099; 
+	
+}
+#footblk{ width:100%; float:left; padding-right:3.3%; background:#3366FF;
+	  }		 
+.foot-tit{ color:#ffffff; font-weight:bold; font-size:larger; margin-top:1.5em; margin-bottom:1.5em; background:#3366FF;
+	  }	
+#footblk img{width:100%; height:100%; vertical-align:middle; 
+	  }		  
+#footblk p{ line-height:1.5em; text-indent:2em; text-align:justify; background:#3366FF;color:#ffffff; float:left;
+	  }		 
+.divider{ height:1px;border:none;border-top:1px solid #0033FF; margin-top:1.5em; margin-bottom:1.5em; background:#3366FF;
+   
+	  }	
+	  
+.list{list-style-type:disc; width:100%;background:#3366FF; color:#ffffff; padding-left:15px;
+}
+.list li{  width:50%; float:left; background:#3366FF;} 
+
+.list li a{ text-decoration:none; line-height:2em; color:#ffffff; background:#3366FF;} 
+.list li a:hover{ color:#e97c13;border-bottom: solid 1px #e97c13;}
+
+.address{ line-height: 2em; color:#3366FF; background:#3366FF;} 
+.address a{ text-decoration:none; background:#3366FF;color:#ffffff;} 
+.address a:hover{ text-decoration: underline; color:#ffffff;} 
+
+.address b{ text-decoration:none; background:#3366FF;color:#ffffff;} 
+.address p{  width:100%;} 
+
+#pro00{width:100%;margin:0 auto; /*background:#994466; height:30px;*/}
+#proo{;width:100%;margin:0 auto; /*background:#998866;height:30px*/}
+   
+#proo ul{ width:85%;height:100%;list-style-type:none;padding:0;margin: 0 auto; /*border:1px solid #000;*/} 
+#proo ul li{float:left; width:25%;height:100%;} 
+#proo ul li a{display:block;cursor:pointer;width:100%; height:100%;text-align:center;text-decoration:none;line-height:2em;color:#3366ff;font-weight:bold;background-color:} 
+#proo li .hover{ color:#e97c13;border-bottom: solid 4px #e97c13;  /* background-color:#00CC99;*/}
+#proo ul li a:hover,a:active
+{font-stretch:extra-expanded; font-weight:bold;  
+/*background-color:#cc7700;font-size:x-large;*/
+}
+.lib_Contentbox{margin:0 auto;height:100%; width:90%; text-align:center; /*border:1px solid #0000FF;*/}
+
+
+#showall{height:;width:100%;margin:0 auto;/* background:#00CC33*//*display: none*/}
+#show{height:;width:100%;margin:0 auto; overflow:hidden;display:block; /*background:#6cc0ea;*/ /*border:1px solid #000000;*/}
+.imgtext{height:; width:33.33%;text-align:center;float:left; padding-right:0.9%; margin-bottom:1.5%/*background:#993366;*/ /*border:1px solid #00CC33; */}
+.img{width:95%; height:;text-align:center; margin:0 auto; margin-bottom:4px;/*border:1px solid #339933;*/} 
+.img img{ width:100%; height:100%; border:1px solid #ffffff;transition: all 0.6s;} 
+.img a:hover img{/*border:1px solid #00CCCC;*/ transform: scale(1.1);}
+.desc 
+  { width:94%; /*background: #00CC99;*/
+   /* border:1px solid #333333;*/
+   text-align:center;   height:2.5em; line-height:1.5em;font-size:0.9em;*/}
+	
+#txtpart{width:100%; margin: 0 auto;text-align:center;/* background: #FFFF33;*/}
+#txtcontainer{width:94%; margin: 0 auto; overflow:hidden; /* background: #33FF00;*/}
+.project,.news,.study{width:100%; margin-bottom:0.8em; /*float:left; padding-right:3.33%;background: #CCFFFF;*/ } 
+	.container {
+  width: 96%;
+  padding-right: 0;
+  padding-left: 0;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+
+	.col-lg-4 {
+    -ms-flex: 0 0 33.333333%;
+    flex: 0 0 33.333333%;
+    max-width: 100%;
+  }
+
+.nwm{ margin: 0 auto; /*height:1em; vertical-align:text-bottom;background: #CCFFFF;*/ } 
+.nw span{font-family: Arial, Helvetica, sans-serif; font-weight:bold; float:left;color: #3366ff;}
+.nwm a{text-decoration:none; color: #333333;font-size:1em; float:right;margin-top:0em;}
+
+.nw{width:80%;float:left; text-align:left;color: #3366ff;font-weight:bold;}
+.more{width:20%;font-family: Arial, Helvetica, sans-serif; float:right; }
+.more a{ text-decoration:none; color:#333333;font-size:em;}
+.more a:active{background-color:#ffffff; font-size:larger;}
+
+.xuxian{width:100%;clear:both; border-top: #00CC99  dotted;}
+
+.ncon li{text-align:left; font-family: "Times New Roman", Times, serif;width:100%;margin: 0 auto;color: #333333; /*background: #00FFFF;*//* border:1px solid #000;*/}
+.ncon{padding-left:3.33%;}
+.ncon ul li a{text-decoration:none;; font-size:1em;color: #333333; line-height:1.5em;}
+.ncon ul li a:hover, a:visited{ text-decoration:underline;/*font-size: larger;*/}
+.ncon ul li a:active{background-color:#ffffff;}
+
+    #contact{width:100%;color: #ffffFF; padding-left:5%; font-size:1.5em;line-height:2.0em;background-color: #3366FF;font-weight:bold;}
+	
+	
+#navcon0{height:auto;width:100%;margin:0 auto; /*background:#00CC33;*/}
+#navcon{height:auto;width:96%;margin:0 auto; padding-right:3%;/*background:#6cc0ea;*//* border:1px solid #000000;*/}
+
+#leftnav{ display: none;height:auto;width:20%; float: right; background: #F6F6F6;/*padding-right:3%;background: #CCFFFF;border:1px solid  #00CC33;*/}
+.leftp{width:100%; margin:0 auto;background:#F0F0F0; ; height: 2em;line-height:2em;/* padding-left:20px;box-sizing:border-box;
+-moz-box-sizing:border-box; /* Firefox */
+-webkit-box-sizing:border-box; /* Safari */*/
+color:#FFFFFF; font-weight:bold; font-size:1.25em; text-align:center;}
+
+#total{font-family:Arial, Helvetica, sans-serif; font-size:0.8em; line-height:1.8em; padding-left:1em; cursor: pointer}
+#total li{ list-style: disc; }
+#total ul{  padding-left:1em; }
+#total a{ text-decoration:none; color:#000000;}
+#total a:hover{ text-decoration:underline;color:#e97c13;background-color:;font-size:;}
+
+#total2{font-family:Arial, Helvetica, sans-serif; font-size:0.8em; line-height:1.8em; padding-left:1em; cursor: pointer}
+#total2 li{ list-style: none; }
+#total2 ul{  padding-left:1em; }
+#total2 ul li{float:left; width:20%;text-align:center;}	
+#total2 a{ text-decoration:none; color:#000000;}
+#total2 a:hover{ text-decoration:underline;color:#e97c13;background-color:;font-size:;}
+	
+
+	
+#rigtcon{width:80%;float: left; padding-left:3%;/*background: #FFFFCC;*//*border:1px solid  #0000CC;*/}
+.rightp{width:100%;margin:0 auto;background:; height:2em;line-height:2em; color:#3366ff; font-weight:bold; font-size:1.25em;}
+.rightcon{width:100%;margin:0 auto;auto; padding-top:10px;font-size:0.75em;font-family: Verdana, Arial, Helvetica, sans-serif}
+.rightcon img{width:130%; height:130%;margin:0 auto;auto;/*防止图片随宽度变化缩的太小*/}
+	
+	#leftnavmaterial{ display: ;height:auto;width:100%; float: right; /*background: #99CC33 ;/*padding-right:3%;background: #CCFFFF;border:1px solid  #00CC33;*/}
+		
+.leftpmaterial{width:100%; margin:0 auto;background:; ; height: 2em;line-height:2em;/* padding-left:20px;box-sizing:border-box;
+-moz-box-sizing:border-box; /* Firefox */
+-webkit-box-sizing:border-box; /* Safari */*/
+color:; font-weight:bold; font-size:1.25em; text-align:center;}
+	
+#rigtconmaterial{width:100%;float: left; padding-left:0%;/*background: #FFFFCC;*//*border:1px solid  #0000CC;*/}
+.rightpmaterial{width:100%;margin:0 auto;background:; height:2em;line-height:2em; color:#3366ff; font-weight:bold; font-size:1.25em;}
+.rightconmaterial{width:100%;margin:0 auto;auto; padding-top:10px;font-size:0.75em;font-family: Verdana, Arial, Helvetica, sans-serif}
+
+.productshead{background:; color:#3366FF; width:100%; margin-left:0;height:1.875em; line-height:1.875em; text-align:center;font-size:1.5em; font:bold;}
+
+  #table{ width:100%;}
+  #table2{ width:100%;text-align:center;font-size:0.55em;line-height:2em;}
+	
+	#tablem{ width:100%;text-align:center;font-size:0.55em;line-height:2em;
+    background-color: #F1F0EF;
+	}/* 一行30列太满了，表格有其默认大小，无论字体再小，都不能自适应缩放，20列可以，2行的话，15列。
+设计：2个表，1900上时，各50%宽一行上；小于1900大于800时，还是2个表，各100%两行上；再小的话，3行，这样的话一开始就需要设计成3行，大1900，各33.333%；但是中间这个范围不好做了，除非通过另外手段，隐藏的方式，分别各自设计，然后显示/隐藏，结论：两种手段结合，小和中大通过显/藏，中和大改宽度。*/
+#newsdate{font-weight: bold;}
+.input-control {width:100%;
+	border:1px solid #CCCCCC;line-height:2em;  
+}
+.label-control {width:100%;line-height:2em;  font-size:0.9em;
+}
+
+}
+ 
+
+@media (min-width:768px)
+{
+ body{font-size: 1rem;}/*1rem 导航栏缩放到768刚刚好*/
+      #smallnav {display: none;} 
+	       .mobile-nav {display: none;} 
+		.bg {
+background-color:; }
+
+#top0 {
+	height:0em;/*原为固定整个top是7.16*/
+}
+#top {
+	height:7.16em;
+    background-color: #FFFFFF;
+	left:0;z-index: 2; /*position:fixed;top:0;*/ }
+
+  #row2 {
+	 padding-left:3%;
+}
+
+#email{
+padding-right:3%;}
+
+.clear{ clear:both; height:0.33em;}
+
+#proo ul li a{ font-size:1.125em;} 
+
+#bottom{ width:100%; background:#3366FF; padding:0px; border:0px solid #990099;  padding-left:3%; 
+	
+}
+#footblk{ width:33.33%; float:left; padding-right:3%; background:#3366FF;
+	  }		 
+.foot-tit{ color:#ffffff; font-weight:bold; font-size:larger; margin-top:1.5em; margin-bottom:1.5em; background:#3366FF;
+	  }	
+#footblk img{width:100%; height:100%; vertical-align:middle; 
+	  }		  
+#footblk p{ line-height:1.5em; text-indent:2em; text-align:justify; background:#3366FF;color:#ffffff; font-size:0.8em;
+	  }		 
+  
+	  
+.divider{ height:1px;border:none;border-top:1px solid #0033FF; margin-top:1.5em; margin-bottom:1.5em; background:#3366FF;
+   
+	  }	
+	  
+.list{list-style-type:disc; width:100%;background:#3366FF; color:#ffffff; padding-left:15px;
+}
+.list li{  width:50%; float:left; background:#3366FF;} 
+
+.list li a{ text-decoration:none; line-height:2em; color:#ffffff; background:#3366FF; font-size:0.9em;} 
+.list li a:hover{ color:#e97c13;border-bottom: solid 1px #e97c13;}
+
+.address{ line-height: 2em; color:#3366FF; background:#3366FF;} 
+.address a{ text-decoration:none; background:#3366FF;color:#ffffff;} 
+.address a:hover{ text-decoration: underline; color:#ffffff;} 
+
+.address b{ text-decoration:none; background:#3366FF;color:#ffffff;} 
+.address p{  width:100%;} 
+
+
+#pc p{width:100%;margin: 0 auto;text-align:center; color:#3366ff; line-height:2.5em; font-stretch:ultra-expanded; font-size:2em; font-weight:bold;
+/* background-color:#00CC99;*/} 
+
+#pro00{width:100%;margin:0 auto; /*background:#994466; height:30px;*/}
+#proo{;width:100%;margin:0 auto; /*background:#998866;height:30px*/}
+   
+#proo ul{ width:85%;height:100%;list-style-type:none;padding:0;margin: 0 auto; /*border:1px solid #000;*/} 
+#proo ul li{float:left; width:25%;height:100%;} 
+#proo ul li a{display:block;cursor:pointer;width:100%; height:100%;text-align:center;text-decoration:none;line-height:2em;color:#3366ff;font-weight:bold;background-color: #FFFFFF} 
+#proo li .hover{ color:#e97c13;border-bottom: solid 4px #e97c13;  /* background-color:#00CC99;*/}
+#proo ul li a:hover,a:active
+{font-stretch:extra-expanded; font-weight:bold;  
+/*background-color:#cc7700;font-size:x-large;*/
+}
+.lib_Contentbox{margin:0 auto;height:100%; width:90%; text-align:center; /*border:1px solid #0000FF;*/}
+
+
+#showall{height:;width:100%;margin:0 auto;/* background:#00CC33*//*display: none*/}
+#show{height:;width:100%;margin:0 auto; overflow:hidden;display:block; /*background:#6cc0ea;*/ /*border:1px solid #000000;*/}
+.imgtext{height:; width:24.1%;text-align:center;float:left; margin-right:0.9%; margin-bottom:1.5%/*background:#993366;*/ /*border:1px solid #00CC33; */}
+.img{width:95%; height:;text-align:center; margin:0 auto; margin-bottom:4px;/*border:1px solid #339933;*/} 
+.img img{ width:100%; height:100%; border:1px solid #ffffff;transition: all 0.6s;} 
+.img a:hover img{/*border:1px solid #00CCCC;*/ transform: scale(1.1);}
+.desc 
+  { width:94%; /*background: #00CC99;*/
+   /* border:1px solid #333333;*/
+   text-align:center;   height:em; line-height:1.5em;font-size:0.9em;*/}
+   
+   #txtpart{width:100%; margin: 0 auto;text-align:center;/* background: #FFFF33;*/}
+#txtcontainer{width:94%; margin: 0 auto; overflow:hidden; /* background: #33FF00;*/}
+.project,.news{width:33.33%; float:left;margin-bottom:0.8em;padding-right:3.33%;  /*float:left; ;background: #CCFFFF;*/ } 
+.study{width:33.33%; float: right;margin-bottom:0.8em;padding-right:%;  /*float:left; ;background: #CCFFFF;*/ } 
+	
+	.container {
+  width: 98%;
+  padding-right:0;
+  padding-left: 3.3%;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+
+.col-lg-4 {
+    -ms-flex: 0 0 33.333333%;
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;padding-right: 3.3%;
+  }
+
+.row {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  margin-right: ;
+  margin-left: ;
+}
+
+
+.nwm{ margin: 0 auto; /*height:1em; vertical-align:text-bottom;background: #CCFFFF;*/ } 
+.nw span{font-family: Arial, Helvetica, sans-serif; font-weight:bold; float:left;color: #3366ff;}
+.nwm a{text-decoration:none; color: #333333;font-size:1em; float:right;margin-top:0em;}
+
+.nw{width:80%;float:left; text-align:left;color: #3366ff;font-weight:bold;}
+.more{width:20%;font-family: Arial, Helvetica, sans-serif; float:right; }
+.more a{ text-decoration:none; color: #333333;font-size:1em;}
+.more a:active{background-color:#ffffff; font-size:larger;}
+
+.xuxian{width:100%;clear:both; border-top: #00CC99  dotted;}
+
+.ncon li{text-align:left; color: #333333;    /*background: #00FFFF;*//* border:1px solid #000;为什么设置overflow:hidden;后前面圆点一同会消失？*/}
+.ncon{padding-left:1.0em; }
+.ncon ul li a{text-decoration:none;; font-size:1em;color: #333333; line-height:1.5em;}
+.ncon ul li a:hover, a:visited{ text-decoration:underline;/*font-size: larger;*/}
+.ncon ul li a:active{background-color:#ffffff;}
+
+   #contact{width:90%;color: #3366FF; font-size:2em;line-height:2.5em;font-weight:bold; border-bottom:1px  dotted #000000;background-color:;}
+	
+	
+#navcon0{height:auto;width:100%;margin:0 auto; /*background:#00CC33;*/}
+#navcon{height:auto;width:90%;margin:0 auto; padding-right:0%;/*background:#6cc0ea; border:1px solid #000000;*/}
+	
+#leftnav{ display: none;height:auto;width:20%; float: right; /*background: #99CC33 ;/*padding-right:3%;background: #CCFFFF;border:1px solid  #00CC33;*/}
+.leftp{width:100%; margin:0 auto;background:; ; height: 2em;line-height:2em;/* padding-left:20px;box-sizing:border-box;
+-moz-box-sizing:border-box; /* Firefox */
+-webkit-box-sizing:border-box; /* Safari */*/
+color:; font-weight:bold; font-size:1.25em; text-align:center;}
+	
+#total{font-family:Arial, Helvetica, sans-serif; font-size:0.8em; line-height:1.8em; padding-left:1em; cursor: pointer}
+#total li{ list-style: disc; }
+.ullist{  padding-left:1em; }
+#total ul{  padding-left:1em; }
+#total a{ text-decoration:none; color:#000000;}
+#total a:hover{ text-decoration:underline;color:#e97c13;background-color:;font-size:;}
+#total a:visited{background-color:#FFFFFf;}
+	
+	#total2{font-family:Arial, Helvetica, sans-serif; font-size:0.8em; line-height:1.8em; padding-left:1em; cursor: pointer}
+#total2 li{ list-style: disc; }
+#total2 ul{  padding-left:1em; }
+#total2 a{ text-decoration:none; color:#000000;}
+#total2 a:hover{ text-decoration:underline;color:#e97c13;background-color:;font-size:;}
+	
+#newsdate{font-weight: bold;}
+	
+#rigtcon{width:80%;float: left; padding-left:0%;/*background: #FFFFCC;*//*border:1px solid  #0000CC;*/}
+.rightp{width:100%;margin:0 auto;background:; height:2em;line-height:2em; color:#3366ff; font-weight:bold; font-size:1.25em;}
+.rightcon{width:100%;margin:0 auto;auto; padding-top:10px;font-size:1em;font-family: Verdana, Arial, Helvetica, sans-serif}
+
+#leftnavmaterial{ display: ;height:auto;width:10%; float: right; /*background: #99CC33 ;/*padding-right:3%;background: #CCFFFF;border:1px solid  #00CC33;*/}
+.leftpmaterial{width:100%; margin:0 auto;background:; ; height: 2em;line-height:2em;/* padding-left:20px;box-sizing:border-box;
+-moz-box-sizing:border-box; /* Firefox */
+-webkit-box-sizing:border-box; /* Safari */
+color:; font-weight:bold; font-size:1.25em; text-align:center;}
+	
+#rigtconmaterial{width:90%;float: left; padding-left:0%;/*background: #FFFFCC;*//*border:1px solid  #0000CC;*/}
+.rightpmaterial{width:100%;margin:0 auto;background:; height:2em;line-height:2em; color:#3366ff; font-weight:bold; font-size:1.25em;}
+.rightconmaterial{width:100%;margin:0 auto;auto; padding-top:10px;font-size:1em;font-family: Verdana, Arial, Helvetica, sans-serif}
+	
+ #horizontaltwo{ width:738px; margin:0 0;}
+ #horizontaltwo img{ width:50%; height:100%; }
+ 
+ .productshead{background:; color:#3366FF; width:100%; margin-left:0;height:1.875em; line-height:1.875em; text-align:center;font-size:1.5em; font:bold;}
+
+  #table{ width:738px;}/* 方便电焊网货描对齐 */
+  #table2{ width:100%;text-align:center;font-size:0.8em;line-height:2em;}
+ #tablem{ width:100%;text-align:center;font-size:0.8em;line-height:2em; 
+    background-color: #F1F0EF;
+	}	
+.input-control {width:85%;
+	border:1px solid #CCCCCC;float:right; line-height:2em;  
+}
+.label-control {width:10%;line-height:2em;  font-size:0.9em;
+}
+} 
+
+
+@media (min-width:900px)
+{
+
+  body{font-size: 1.0rem;}  
+  
+
+	
+#row2 {
+	 padding-left:5%;
+}
+
+#email{
+padding-right:5%;}
+
+#proo ul li a{ font-size:1.125em;} 
+
+#bottom{ width:100%; background:#3366FF; padding:0px; border:0px solid #990099;  padding-left:5%; 
+	
+}
+#footblk{ width:33.33%; float:left; padding-right:5%; background:#3366FF;
+	  }		 
+.foot-tit{ color:#ffffff; font-weight:bold; font-size:larger; margin-top:1.5em; margin-bottom:1.5em; background:#3366FF;
+	  }	
+#footblk img{width:100%; height:100%; vertical-align:middle; 
+	  }		  
+#footblk p{ line-height:1.5em; text-indent:2em; text-align:justify; background:#3366FF;color:#ffffff; font-size:1em; 
+	  }		 
+	  
+		  
+.divider{ height:1px;border:none;border-top:1px solid #0033FF; margin-top:1.5em; margin-bottom:1.5em; background:#3366FF;
+   
+	  }	
+	  
+.list{list-style-type:disc; width:100%;background:#3366FF; color:#ffffff; padding-left:15px;
+}
+.list li{  width:50%; float:left; background:#3366FF;} 
+
+.list li a{ text-decoration:none; line-height:2em; color:#ffffff; background:#3366FF;font-size:1em; } 
+.address{ line-height: 2em; color:#3366FF; background:#3366FF;} 
+.address a{ text-decoration:none; background:#3366FF;color:#ffffff;} 
+.address b{ text-decoration:none; background:#3366FF;color:#ffffff;} 
+.address p{  width:100%;} 
+
+.desc 
+  { width:94%; /*background: #00CC99;*/
+   /* border:1px solid #333333;*/
+   text-align:center;  /*  height:2.5em; line-height:2.5em;font-size:0.65em;*/}
+   
+.container {
+  width: 98%;
+  padding-right:0;
+  padding-left: 3.3%;
+  margin-right: auto;
+  margin-left: auto;
+}
+}
+
+
+@media (min-width: 1024px)
+{
+
+  body{font-size: 1rem;}/*>=1024*/
+  
+  .desc 
+  { width:94%; /*background: #00CC99;*/
+   /* border:1px solid #333333;*/
+   text-align:center;   /* height:2.5em; line-height:2.5em;font-size:0.8em;*/}
+   
+   
+         #txtpart{width:100%; margin: 0 auto;text-align:center;/* background: #FFFF33;*/}
+#txtcontainer{width:94%; margin: 0 auto; overflow:hidden; /* background: #33FF00;*/}
+.project,.news,{width:33.33%; float:left;margin-bottom:0.8em;padding-right:3.33%;  /*float:left; ;background: #CCFFFF;*/ } 
+.study{width:33.33%; float: right;margin-bottom:0.8em;padding-right:%;  /*float:left; ;background: #CCFFFF;*/ } 
+
+.nwm{ margin: 0 auto; /*height:1em; vertical-align:text-bottom;background: #CCFFFF;*/ } 
+.nw span{font-family: Arial, Helvetica, sans-serif; font-weight:bold; float:left;color: #3366ff;}
+.nwm a{text-decoration:none; color: #333333;font-size:1em; float:right;margin-top:0em;}
+
+.nw{width:80%;float:left; text-align:left;color: #3366ff;font-weight:bold;}
+.more{width:20%;font-family: Arial, Helvetica, sans-serif; float:right; }
+.more a{ text-decoration:none; color: #333333;font-size:1em;}
+.more a:active{background-color:#ffffff; font-size:larger;}
+
+.xuxian{width:100%;clear:both; border-top: #00CC99  dotted;}
+
+.ncon li{text-align:left; font-family: "Times New Roman", Times, serif;width:100%;margin: 0 auto;color: #333333;/*background: #00FFFF;*//* border:1px solid #000;*/}
+.ncon{padding-left:3.33%;}
+.ncon ul li a{text-decoration:none;; font-size:1em;color: #333333; line-height:1.5em;}
+.ncon ul li a:hover, a:visited{ text-decoration:underline;/*font-size: larger;*/}
+.ncon ul li a:active{background-color:#ffffff;}
+
+
+#navcon0{height:auto;width:100%;margin:0 auto; /*background:#00CC33;*/}
+#navcon{height:auto;width:90%;margin:0 auto; padding-right:0%;/*为了右边也是5%;background:#6cc0ea;*//* border:1px solid #000000;*/}
+
+#leftnav{ display:block;height:auto;width:20%; float: right; background:;/*padding-right:3% 会显示父背景色;background: #CCFFFF;border:1px solid  #00CC33;*/}
+.leftp{width:100%; margin:0 auto;background:; ; height: 2em;line-height:2em;/* padding-left:20px;box-sizing:border-box;
+-moz-box-sizing:border-box; /* Firefox */
+-webkit-box-sizing:border-box; /* Safari */*/
+color:#; font-weight:bold; font-size:1.25em; text-align:center;}
+.leftpRelatedimg{ width:100%; height:100%;}
+.leftpRelated{ padding-top:6em;}
+
+
+
+#total{font-family:Arial, Helvetica, sans-serif; font-size:0.8em; line-height:1.8em; padding-left:1em; cursor: pointer}
+#total li{ list-style: disc; }
+
+#total ul{  padding-left:1em; }
+#total a{ text-decoration:none; color:#000000;}
+#total a:hover{ text-decoration:underline;color:#e97c13;background-color:;font-size:;}
+
+
+#rigtcon{width:75%;float: left; padding-left:0%;/*background: #FFFFCC;*//*border:1px solid  #0000CC;*/}
+.rightp{width:100%;margin:0 auto;background:; height:2em;line-height:2em; color:#3366ff; font-weight:bold; font-size:1.25em;}
+.rightcon{width:100%;margin:0 auto;auto; padding-top:10px;font-size:1em;font-family: Verdana, Arial, Helvetica, sans-serif}
+
+.productshead{background:; color:#3366FF; width:80%; margin-left:0;height:1.875em; line-height:1.875em; text-align:center;font-size:1.5em; font:bold;}
+
+
+} 
+@media (min-width: 1100px) {
+  body{font-size:1.0em;}
+    .desc 
+  { width:94%; /*background: #00CC99;*/
+   /* border:1px solid #333333;*/
+   text-align:center;  /*  height:2.5em; line-height:2.5em;font-size:0.825em;*/}
+   
+   
+} /*>=1100 可考虑导航栏和logo放一行*/
+@media (min-width: 1280px) {
+  body{font-size: 1.0em;}
+    .desc 
+  { width:94%; /*background: #00CC99;*/
+   /* border:1px solid #333333;*/
+   text-align:center;  /*  height:2.5em; line-height:2.5em;font-size:1em;*/}
+   
+
+	
+} 
+
+@media (min-width: 1366px) {
+  body{font-size:1rem;}
+}  
+@media (min-width: 1440px) {
+  body{font-size:1.0em;}
+} 
+@media (min-width: 1680px) {
+  body{font-size: 1.375em;}
+} 
+@media (min-width: 1920px) {
+  body{font-size:1.5em;}
+} 
+
+      #smallnav { float:right; background-color:; padding-top:0.875em;/*0.625em使图片垂直居中, 由于无背景色，如需和Email齐，则稍微往下点*/}
+	  #smallnav a:link,a:visited{display:; }
+	  #smallnav a:hover,a:active{ background-color:;} /*此处背景色为什么只显示下面小部分？？*/
+	  
+
+
+#top0 {
+	width:100%;
+}
+#top {
+	width:100%;
+    
+	}
+	
+#row1 {
+	width:100%; height:0.875em;background-color:; padding-right:5%;
+}
+#time {
+	color:#3366FF; 
+	float: right;
+	font-size:0.875em;
+
+}
+
+.bg {
+ width:100%; height:3.75em;}
+
+#row2 {
+	width:100%; 
+}
+
+#logo{
+	  float:left; height:3.75em; width:18.75em;
+	  }		 
+  
+#logo img{
+	   width:100%; height:100%;
+}
+
+#email{
+	float:right;
+	text-align:right;
+	color:#3366FF;
+	padding-top:1.875em;
+	font-style:italic;
+    font-weight:bolder;
+	
+}
+#email a{
+
+	   text-decoration:none; color:#e97c13;
+	
+}
+
+
+
+#row3 {
+	width:100%;height:1.875em; background-color:#3366FF;/* 以下是为了只固定导航 */
+     position: fixed; 
+top: 5.285em;
+transition: all 0.3s;
+}
+
+#nav{width:97%; height:1.875em;line-height:1.875em;background-color:#;} 
+#nav ul{ list-style-type:none;margin-left:0px;margin-right:0px;background-color:#;
+}
+#nav ul li{ float:left; font-weight:bold; width:12.5%;text-align:center;background-color:#; } 
+#nav ul li a:link,a:visited
+{
+display:block; color:#ffffFF;background-color:#3366FF;/* 设置此处后虽然有了背景色，但是为什么logo下面会有条蓝线？？？ */
+text-decoration:none; 
+}
+#nav ul li a:hover,a:active
+{
+font-size: larger; color:#e97c13;
+}
+
+
+.about{width:90%; text-align: justify; line-height:2em; text-indent:2.5em; color: #333333}
+
+.middle{ width:100%;
+	
+}
+.middle img{ width:100%; height:100%; vertical-align:middle; text-align:center;
+	
+}
+.foot{ width:100%; background: #3366FF; padding:0px; border:0px solid #990099; }
+
+.arrow{width:100%;
+ }
+
+
+.newslist{width:100%; margin: 0 auto; padding-left:5%; padding-right:5%; }
+.newspic{width:11em; float:left; height:8em;line-height: 8em;}
+.newsphoto{display: inline-block; vertical-align: middle;}
+.newscon{width:%; float:; padding-left:5%;  line-height:1.5em;}/* 为什么随着宽度变小，会错行而非在一行？？？ */
+.newstitle a{color:#3366ff;text-decoration:none;text-align:left; }
+.newstitle a:hover,a:active{color:#e97c13;text-decoration:underline;text-align:left; }
+.newstitle a:active{background-color:#ffffff;}
+
+.showline{width:100%; clear:both; border-top:2px dashed  #EBE4E4 ;}
+
+.newssummary{overflow:hidden}
+
+.knowledgelist{width:100%; margin: 0 auto; padding-left:5%; padding-right:5%; }
+.knowledgepic{width:6em; float:left; height:4em; }
+.knowledgecon{width:%; float:; padding-left:5%;line-height:1.5em;}/* 为什么随着宽度变小，会错行而非在一行？？？ */
+.knowledgetitle a{color:#3366ff;text-decoration:none;text-align:left; }
+.knowledgetitle a:hover,a:active{color:#e97c13;text-decoration:underline;text-align:left; }
+.knowledgetitle a:active{background-color:#ffffff;}
+
+.knowledgeshowline{width:100%; clear:both;border-top:1px dashed  #EBE4E4 ;/* border-top:1px  dotted #000000; */}
+
+.knowledgesummary{overflow:hidden}
+
+
+.faqlist{width:100%; margin: 0 auto; padding-left:5%; padding-right:5%; line-height:1.5em; color:; padding-bottom:1em;}
+
+.baktlist{width:20%;height:30px ;margin: 0 auto;line-height:30px; font-stretch:extra-expanded; font-size: medium; /* background:#3366FF;*/} 
+
+.baktlist a:hover,a:active
+{
+background-color:#3366FF;font-size:larger; color:#FFFFFF;
+}
+.views{width:100%;height:2.5em;margin: 0 auto;text-align:center; font-stretch:extra-expanded; color: #666666;/*background:#fcccff;*/} 
+
+
+.baktlist a:link,a:visited
+{
+display:block;
+
+text-align:center;
+text-decoration:none;/* 此处为什么加上 color:#FFFFFF;后会影响导航的a值显示不出来白字*/
+}
+.baktlist a{text-decoration:none;color:#3366FF;
+}
+
+.form-group{ clear: both; 
+}
+.btn-submit{color:white; font-weight: bold; font-size:1.2em;line-height:2.4em; padding-left:0.2em; padding-right:0.2em;background:#3366FF;
+}
+.btn-submit:hover{
+  background-color:#3e8e41; /* 鼠标悬停时的背景颜色 */
+}
