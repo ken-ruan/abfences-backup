@@ -152,8 +152,9 @@ margin-left: auto;
 		    
            </div>
   
-	 <div class="form"><form id="contactForm" name="myForm" action="mail.php" method="post">
-  <!-- 防重复提交表单-->
+	 <div class="form"><form id="contactForm" name="myForm" action="https://api.web3forms.com/submit" method="post">
+ <input type="hidden" name="access_key" value="413627fc-53d9-4470-9b1f-eba002d3abda">
+		 <!-- 防重复提交表单-->
    <input type="hidden" name="token" value="<?php echo $_SESSION['token']?>">
      <!-- 防重复提交表单-->
   <h1> Complaints & Feedback</span>.
